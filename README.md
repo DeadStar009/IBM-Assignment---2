@@ -32,6 +32,7 @@ The system automates customer support workflows by classifying customer queries,
 
 # System Architecture
 
+```text
 Customer Query
 ↓
 Load Memory
@@ -55,7 +56,7 @@ Supervisor Agent
 Save Memory
 ↓
 Final Response
-
+```
 ---
 
 # Technologies Used
