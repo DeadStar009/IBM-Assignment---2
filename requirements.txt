@@ -1,0 +1,13 @@
+colorama
+langgraph>=0.3
+langgraph-checkpoint-sqlite
+langchain>=0.3
+langchain-community>=0.3
+langchain-core>=0.3
+langchain-ollama>=0.3
+faiss-cpu
+pydantic
+typing_extensions
+python-dotenv
+aiosqlite
+sqlalchemy

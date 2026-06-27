@@ -1,0 +1,11 @@
+Q: How do I reset my password?
+A: Use Forgot Password.
+
+Q: How do I update my profile?
+A: Settings -> Profile.
+
+Q: How do I download invoices?
+A: Billing -> Invoices.
+
+Q: How do I deactivate my account?
+A: Contact support.

@@ -1,0 +1,5 @@
+Refund requests: Processed within 7 business days.
+Subscription cancellation: Effective at end of billing cycle.
+Compensation: Requires management approval.
+Account closure: Requires supervisor approval.
+Escalation: Escalations are reviewed by management within 48 hours.

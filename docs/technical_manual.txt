@@ -1,0 +1,10 @@
+Maximum upload size: 100 MB.
+Supported browsers: Chrome, Firefox, Edge.
+If uploads fail:
+1. Check file size.
+2. Check internet connection.
+3. Update browser.
+Common crash causes:
+- Insufficient memory.
+- Unsupported file type.
+- Browser extension conflicts.
